@@ -1,0 +1,9 @@
+.venv/
+.env
+.env.*
+__pycache__/
+*.pyc
+data/raw/*
+!data/raw/README.md
+reports/*.json
+.vscode/

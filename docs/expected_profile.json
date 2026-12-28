@@ -1,0 +1,13 @@
+{
+  "invoice_lines": 541909,
+  "columns": 8,
+  "distinct_invoice_numbers": 25900,
+  "cancellation_invoices": 3836,
+  "cancellation_lines": 9288,
+  "distinct_known_customers": 4372,
+  "lines_without_customer_id": 135080,
+  "distinct_country_labels": 38,
+  "negative_quantity_lines": 10624,
+  "first_timestamp": "2010-12-01 08:26:00",
+  "last_timestamp": "2011-12-09 12:50:00"
+}
