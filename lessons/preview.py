@@ -14,5 +14,6 @@ print(lines.to_string(index=False))
 
 print("Distinct invoice numbers", lines["InvoiceNo"].nunique())
 print("Sample value in GBP", round(lines["LineValue"].sum(), 2))
+print("Sample Head: ", sample.head)
 
 # Exercise: print the sum of Quantity. Predict it first.
